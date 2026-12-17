@@ -26,8 +26,7 @@ module top;
     
   end
   
-  // remove the first element and put it in the last element
-  
+  // remove the first element and put it in the last elements
   initial begin
     for(int i = 0; i < len; i++) begin
       if (i <  len - 1) begin
