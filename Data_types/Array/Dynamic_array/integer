@@ -1,0 +1,28 @@
+//declare a and b both are integer 
+//Assign random values btw 10,20;
+//compare both using if condition and compare with assert
+
+
+module top;
+  integer a, b;
+  
+  
+  initial begin
+    
+    a = $urandom_range(10,20);
+    b = $urandom_range(10,20);
+    
+    $display ("a = %0d, b = %0d", a, b);
+    
+    if (a > b)
+      $display ("a is greater than b");
+    else
+      $display ("a is smaller than b");
+    
+    assert(a > b)
+      $display ("condition is true");
+    else 
+      $display("condition is false");
+    
+  end
+endmodule
